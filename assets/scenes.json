@@ -4,22 +4,22 @@
   "season_label": "冬",
   "weather": "clear",
   "weather_label": "晴",
-  "temperature": 17.7,
+  "temperature": 13.4,
   "city": "玉林",
   "source": "open-meteo",
   "animated": true,
   "gif": true,
   "frames": 20,
   "frame_ms": 90,
-  "updated_at": "2026-11-29",
-  "phase": "dusk",
-  "phase_label": "黄昏",
+  "updated_at": "2026-11-30",
+  "phase": "night",
+  "phase_label": "夜晚",
   "live_file": "scene-live.svg",
   "live_gif": "scene-live.gif",
   "phases": [
     {
-      "key": "dusk",
-      "label": "黄昏",
+      "key": "night",
+      "label": "夜晚",
       "file": "scene-live.svg",
       "gif": "scene-live.gif"
     }
