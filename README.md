@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ### 🌤️ the weather in Home
 
-<img src="assets/scene-live.svg?v=48695868345" width="100%" alt="随天气与季节变化的动态风景">
+<img src="assets/scene-live.svg?v=48851590895" width="100%" alt="随天气与季节变化的动态风景">
 
 
 
